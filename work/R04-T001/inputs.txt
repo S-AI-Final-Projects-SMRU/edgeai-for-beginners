@@ -1,0 +1,16 @@
+Test Case 1:
+Input text: one two three four
+Budget: 3
+
+Test Case 2:
+Input text: empty string
+Budget: 3
+
+Test Case 3:
+Input text: one two
+Budget: 0
+
+Test Case 4:
+Input text: one two
+Budget: -1
+Expected: ValueError
