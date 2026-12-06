@@ -1,0 +1,28 @@
+Test Case 1 (Smallest valid empty):
+Input text: ""
+Budget: 3
+
+Test Case 2 (Smallest valid single token):
+Input text: one
+Budget: 1
+
+Test Case 3 (Exact boundary fit):
+Input text: one two three
+Budget: 3
+
+Test Case 4 (One over boundary):
+Input text: one two three four
+Budget: 3
+
+Test Case 5 (Zero budget with tokens):
+Input text: one two
+Budget: 0
+
+Test Case 6 (Zero budget empty):
+Input text: ""
+Budget: 0
+
+Test Case 7 (Smallest invalid):
+Input text: one two
+Budget: -1
+Expected: ValueError
