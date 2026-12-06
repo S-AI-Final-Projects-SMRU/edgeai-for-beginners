@@ -1,0 +1,18 @@
+Initial artifacts: ('base-model',)
+
+Case 1 (Valid):
+1. export: base-model -> onnx-model
+2. quantize: onnx-model -> int4-model
+3. benchmark: int4-model -> bench-report
+
+Case 2 (Out of order):
+1. export: base-model -> onnx-model
+2. benchmark: onnx-model -> bench-report
+3. quantize: onnx-model -> int4-model
+
+Case 3 (Unknown artifact):
+1. export: base-model -> onnx-model
+2. quantize: missing-artifact -> int4-model
+
+Case 4 (Empty plan):
+[]
