@@ -1,0 +1,16 @@
+Lesson manifest (Module02/06.phisilica.md):
+os = Windows 11
+architecture = NPU
+backend = Windows ML / DirectML
+
+Case 1 (Matching):
+probe = make_local_probe('Windows 11', 'NPU', 'Windows ML / DirectML')
+
+Case 2 (Changed architecture):
+probe = make_local_probe('Windows 11', 'CPU', 'Windows ML / DirectML')
+
+Case 3 (Missing capability):
+probe = make_local_probe('Windows 11', 'NPU', None)
+
+Case 4 (Custom callable):
+probe = {'os': 'macOS', 'architecture': 'NPU'}
