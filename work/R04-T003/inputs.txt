@@ -1,0 +1,18 @@
+Required executables: foundry, python3
+Required config fields: model, base_url, api_key
+
+Case 1 (Complete):
+available_executables = {'foundry', 'python3'}
+config = {'model': 'phi-4-mini', 'base_url': 'http://localhost:8000', 'api_key': '<redacted-fixture>'}
+
+Case 2 (Missing executable):
+available_executables = {'python3'}
+config = {'model': 'phi-4-mini', 'base_url': 'http://localhost:8000', 'api_key': '<redacted-fixture>'}
+
+Case 3 (Absent config field):
+available_executables = {'foundry', 'python3'}
+config = {'model': 'phi-4-mini', 'api_key': '<redacted-fixture>'}
+
+Case 4 (Both missing):
+available_executables = {'python3'}
+config = {'model': 'phi-4-mini'}
