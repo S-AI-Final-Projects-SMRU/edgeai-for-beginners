@@ -1,0 +1,19 @@
+Test Case 1:
+Input text: one two three four
+Budget: 3
+
+Test Case 2:
+Input text: ""
+Budget: 3
+
+Test Case 3:
+Input text: one two
+Budget: 0
+
+Test Case 4:
+Input text: one two
+Budget: -1
+Expected: ValueError
+
+Test Case 5 (Equivalence):
+("one two three four", 3), ("one two three", 3), ("", 3), ("one two", 0), ("", 0), ("one two", -1)
