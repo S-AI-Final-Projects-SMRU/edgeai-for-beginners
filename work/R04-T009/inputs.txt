@@ -1,0 +1,8 @@
+Controlled Configurations:
+1. minimal: req_exes=['python3', 'git'], req_fields=['env']
+2. standard: req_exes=['python3', 'git', 'pip'], req_fields=['env', 'api_key']
+3. extended: req_exes=['python3', 'git', 'pip', 'cmake'], req_fields=['env', 'api_key', 'model_dir']
+
+Failure Cases:
+- Missing executable: req_exes=['python3', 'cmake'], avail={'python3'}
+- Absent config field: config={'api_key': '<redacted>'}, req_fields=['env', 'api_key']
