@@ -1,0 +1,11 @@
+Worked Example Manifest:
+format = GGUF
+path = Module04/applied-labs/r04-t007/fixtures/dummy_model.gguf
+max_context = 2048
+
+Case 1 (Worked example): requested_context = 1024
+Case 2 (Exact boundary): requested_context = 2048
+Case 3 (Over limit): requested_context = 4096
+Case 4 (Missing path): path = does_not_exist.gguf, requested_context = 1024
+Case 5 (Unsupported format): format = ONNX, requested_context = 1024
+Case 6 (Invalid context): requested_context = 0
