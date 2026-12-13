@@ -1,0 +1,13 @@
+Initial artifacts: ('base-model',)
+
+Case 1 (Valid):
+export(base-model->onnx-model), quantize(onnx-model->int4-model), benchmark(int4-model->bench-report)
+
+Case 2 (Out of order):
+export(base-model->onnx-model), benchmark(onnx-model->bench-report), quantize(onnx-model->int4-model)
+
+Case 3 (Unknown artifact):
+export(base-model->onnx-model), quantize(unknown-artifact->int4-model)
+
+Case 4 (Failure & recovery):
+[invalid(missing-onnx), valid(export->quantize->benchmark)]
