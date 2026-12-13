@@ -28,11 +28,20 @@ Result:
 
 ## Deliberately Incorrect Assertion Check
 
-Ran a fresh-process assertion expecting `['one', 'two']` instead of `['one', 'two', 'three']`:
+Command (run from repository root):
+
+```bash
+python3 -c "import sys; sys.path.insert(0, 'Module05/applied-labs/r04-t006'); from example import preflight; assert preflight('one two three four', 3)['retained_tokens'] == ['one', 'two']"
+```
+
+Real output (exit code `1`):
 
 ```text
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys; sys.path.insert(0, 'Module05/applied-labs/r04-t006'); from example import preflight; assert preflight('one two three four', 3)['retained_tokens'] == ['one', 'two']
+                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError
-Command exited with code 1
 ```
 
 ## Environment
