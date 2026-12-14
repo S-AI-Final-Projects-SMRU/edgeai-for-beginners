@@ -1,0 +1,10 @@
+Contract Cases:
+- ("one two three four", 3)
+- ("", 3)
+- ("one two", 0)
+- ("one two", -1) -> ValueError
+
+Applied Assessment Cases:
+- Q1 Predict Output: ("alpha beta gamma", 2)
+- Q2 Diagnose Failure: ("one two", -2) -> ValueError
+- Q3 Boundary Policy: ("one two three", 3)
