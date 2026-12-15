@@ -1,0 +1,5 @@
+Operating System: macOS
+Python Version: Python 3.14.6
+Dependencies: Python standard library only
+External Model: None
+GPU Required: No
